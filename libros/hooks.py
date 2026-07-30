@@ -5,6 +5,12 @@ app_description = " Library Menagement System"
 app_email = "sanjudote45@gmail.com"
 app_license = "mit"
 
+scheduler_events = {
+    	"daily": [
+             		"libros.task.daily_maintenance"
+	]   
+}
+
 # Apps
 # ------------------
 
@@ -178,6 +184,7 @@ role_home_page = {
 # 		"libros.tasks.monthly"
 # 	],
 # }
+
 
 # Testing
 # -------
