@@ -38,3 +38,14 @@ https://drive.google.com/file/d/1ua48wrciPtnbfjoibpulagf4bfIEkUCK/view?usp=drive
 
 ### Drive Link
 https://drive.google.com/file/d/1vqYuMn0JfPN6iuuAZucuzUWEKv7B0INo/view?usp=drivesdk
+
+---
+
+## Assignment 5: python-api-background-jobs Assignment
+
+### File
+- `libros/libros/hooks.py`
+- `libros/libros/task.py`
+
+### Drive Link
+https://drive.google.com/file/d/19dFNC3bTBBchut4z_jOfvBsdxCIGkHLK/view?usp=drivesdk
