@@ -1,6 +1,6 @@
 # LMS Frappe Assignments
 
-## Assignment 1: Basics – Asset Bundling
+## Assignment 1: basics-asset-bundling Assignment
 
 ### Files
 - `libros/libros/public/custom_desk.bundle.js`
@@ -11,14 +11,14 @@ https://drive.google.com/file/d/13ou4HyDfcK2hZI8R5KUI6BsFKozkwSCA/view?usp=drive
 
 ---
 
-## Assignment 2: Bench CLI – Production
+## Assignment 2: bench-cli-production Assignment
 
 ### Drive Link
 https://drive.google.com/file/d/1LeF6rlTfXyo6N2FXTDShiJvVCT_Wn1UL/view?usp=drive_link
 
 ---
 
-## Assignment 3: Basics – Python API
+## Assignment 3: basics-python-api Assignment
 
 ### Files
 - `libros/libros/libros/doctype/test_document/test_document.json`
@@ -31,7 +31,7 @@ https://drive.google.com/file/d/1ua48wrciPtnbfjoibpulagf4bfIEkUCK/view?usp=drive
 
 ---
 
-## Assignment 4: Python API Documentation
+## Assignment 4: python-api-documentation Assignment
 
 ### File
 - `libros/libros/api.py`
