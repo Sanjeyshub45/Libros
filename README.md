@@ -49,3 +49,13 @@ https://drive.google.com/file/d/1vqYuMn0JfPN6iuuAZucuzUWEKv7B0INo/view?usp=drive
 
 ### Drive Link
 https://drive.google.com/file/d/19dFNC3bTBBchut4z_jOfvBsdxCIGkHLK/view?usp=drivesdk
+
+---
+
+## Assignment 6: python-api-utilities Assignment
+
+### File
+- `libros/libros/api.py`
+
+### Drive Link
+https://drive.google.com/file/d/1E4Jl6MCXZ4CDNHpng1kJ1UIxLn4iV8Z3/view?usp=drivesdk
