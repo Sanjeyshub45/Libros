@@ -64,6 +64,19 @@ def update_books():
 
     return records
 
+@frappe.whitelist()
+def todo_manipulation():
+    list = frappe.get_list("ToDo",["name","description","owner"],order_by ="creation desc" ,page_length = 5)
+    records = {"email":[]}
+    for row in list:
+        email = frappe.db.get_value("User",row["owner"],"email")
+        records["email"].append(email)
+        time = frappe.utils.now()
+        records["time"] = time       
+
+    return records
+
+
 
     
 
