@@ -59,3 +59,15 @@ https://drive.google.com/file/d/19dFNC3bTBBchut4z_jOfvBsdxCIGkHLK/view?usp=drive
 
 ### Drive Link
 https://drive.google.com/file/d/1E4Jl6MCXZ4CDNHpng1kJ1UIxLn4iV8Z3/view?usp=drivesdk
+
+---
+
+## Assignment 7:  js-frappecall Assignment
+
+### File
+- `libros/libros/api.py`
+- written dialog js script in client script doctype
+
+### Drive Link
+https://drive.google.com/file/d/1oB5YhrH7ro542fCqHB_Oax2iANKrFRsN/view?usp=drivesdk
+
