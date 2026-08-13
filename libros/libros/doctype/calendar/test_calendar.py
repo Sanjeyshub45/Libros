@@ -13,9 +13,9 @@ IGNORE_TEST_RECORD_DEPENDENCIES = []  # eg. ["User"]
 
 
 
-class IntegrationTestTestDocument(IntegrationTestCase):
+class IntegrationTestCalendar(IntegrationTestCase):
 	"""
-	Integration tests for TestDocument.
+	Integration tests for Calendar.
 	Use this class for testing interactions between multiple components.
 	"""
 

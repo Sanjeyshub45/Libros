@@ -5,11 +5,265 @@ app_description = " Library Menagement System"
 app_email = "sanjudote45@gmail.com"
 app_license = "mit"
 
-scheduler_events = {
-    	"daily": [
-             		"libros.task.daily_maintenance"
-	]   
+
+#custom  js,css injection in desk:---place in public/ with format of (<filename>.bundle.js )
+app_include_js =["custom_desk.bundle.js","custom.bundle.js"] 
+app_include_css = "custom.bundle.css"
+
+
+#custom  js,css injection in web:---place in public/ with format of (<filename>.bundle.js )
+web_include_js = "custom_web.bundle.js"
+web_include_css = "custom_web.bundle.css"
+
+
+#custom  js,css injection in webforms:---place in public/ with format of (<filename>.bundle.js ) also have to create .css file inside webform/ to activate css.
+webform_include_js = {
+    "Book":"public/js/custom_webform.bundle.js"
 }
+webform_include_css = {
+    "Book":"public/css/custom_webform.bundle.css"
+}
+
+#cutom js injection in page created in page doctype .no css for this
+page_js = {
+    "demo-page":"public/js/custom_page.bundle.js"
+}
+
+#custom sound injection
+sounds = [
+    {"name":"explosion","src":"/assets/libros/sounds/explosion.mp3","volume":"1"}
+]
+
+
+#email hook to override deafult enail sender:
+# override_email_send = "libros.custom_email.send"
+# get_sender_details = "libros.custom_email.get_sender_details"
+
+#boot info:used to add information in boot while user logged in:
+extend_bootinfo = "libros.boot.boot_session"
+
+#website_context created in webpage doctype -> used to add context information to websites that appears globally.
+website_context = {
+    "favicon":"/assets/libros/image/favicon.svg",
+    "company_name":"Libros",
+    "time":""
+}
+
+#used to update website context for one particular page
+extend_website_page_controller_context = {
+    "frappe.www.404":"libros.www.404"
+}
+
+
+#update website context created inside www/ ->for dynamic global values
+update_website_context = "libros.overrides.overrides.website_context"
+
+
+
+#used for dynamic routes paths:
+# get_web_pages_with_dynamic_routes = (
+#     "libros.public.scripts.dynamic_profile.dynamic_profile" 
+# )
+
+#used to perform opertaion when website clear cache happens:
+website_clear_cache = (
+    "libros.overrides.overrides.clear_website_cache"
+)
+
+#used to redirect website from source to destination:
+# website_redirects = [
+#     {"source":"/404","target":"/test"}
+# ]
+
+
+# #used to handle dunamic route for websites
+# website_route_rules = [
+#     {
+#         "from_route":"/test",
+#         "to_route":"/404"
+# 	}
+# ]
+
+#used to route the site to another site without changing the url path
+# website_path_resolver = "libros.task.resolver"
+
+#used to redirect to particular page when page is not found
+# website_catch_all = "nothing"
+
+#used  to oveeride default index home page
+# home_page = "homepage"
+
+#used to redirect homepage by roles:
+# role_home_page = {
+# 	"Library Member": "desk/libros",
+# 	"Library Admin": "desk/libros"
+# }
+
+#used to set homepage via py script conditions
+# get_website_user_home_page = "libros.website.get_home"
+
+# standard_portal_menu_items = [
+#     {"title": "Dashboard", "route": "/sales-order", "role": "Website User","reference_doctype":"Sales Order"},
+# ]
+
+
+#used to chnage brand logo in nav
+# brand_html = '<div><img src="/assets/libros/image/jackie.jpeg">Come on</div>'
+
+#used to override default template html's
+# base_template = "libros/templates/my_custom_base.html"
+
+#used to override specific template:
+# base_template_map = {
+#     r"sales-order/SALES-0001": "libros/templates/doc_template.html"
+# }
+
+#used to set default mail footer
+default_mail_footer = """
+ <div>
+ Sent via <a href="https://kopykat.in" target="_blank">Kopykat</a>
+</div>
+"""
+
+#used to schedule tasks also look at scheduler_tick_interval on common_site_config:
+# scheduler_events = {
+#     "cron":{
+#         "* * * * *":["libros.task.daily_maintenance"]
+#     } 
+# }
+
+
+#used to add extra field to timline of form view:
+additional_timeline_content = {
+    "ToDo": ["libros.timeline.todo_timeline"]
+}
+
+#ignore the link  on doctype documnent when deleting the linked document
+ignore_links_on_delete =  ["Test"]
+
+#used to override whitlisted method
+# override_whitelisted_methods = {
+#     "frappe.client.get_count":"libros.api.custom_get_count"
+# }
+
+
+#used to override controller methods
+# doc_events = {
+#     "Test":{
+#         "after_insert":"libros.crud.custom_after_insert"
+#     }
+# }
+
+#used to override/extend js script in doctype
+doctype_js = {
+    "Test":"public/js/test.js"
+}
+
+
+#WORKS ON timeo of login
+on_login = "libros.overrides.overrides.successful_login"
+# works after login
+on_session_creation = "libros.overrides.overrides.allocate_free_credits"
+# works when
+on_logout = "libros.overrides.overrides.on_logout"
+
+
+#used to export meta data of doctype is separate folder fixtures/<doctype_name>.json:
+fixtures = [
+    "ToDo"
+]
+
+#used to set doc visibilty permission based on user.
+permission_query_condition = {
+    "ToDo":"libros.permissions.todo_query"
+}
+
+#
+# auto_cancel_exempted_doctypes = ["Hero"]
+
+
+#used to add custom methods and filter to jinja
+# jinja = {
+#     "methods":[
+#         "libros.jinja.methods",
+#          "libros.utils.get_fullname"
+#     ]
+# }
+
+#
+# notification_config = "libros.notification.get_config"
+
+
+#used to hide the user data fields 
+# user_data_fields  =[
+#     {
+#         "doctype": "Student Profile",
+#         "filter_by": "email",
+#         "redact_fields":["email","phone"]
+#     }
+# ]
+
+
+#used to create frappe's signup form 
+signup_form_template = "libros/templates/signup-form.html"
+
+
+#used to mainpulate list view(for specific doctype) :
+doctype_list_js = {"List View":"public/js/doctype_list.bundle.js"}
+
+
+# used to customize tree doctype view:
+# doctype_tree_js 
+
+#used to customize calendar view
+# doctype_calendar_js = {"Calendar View":"public/js/"}
+
+
+#used to add our own icons
+# app_include_icons = "libros/public/image/svg-pack.svg"
+
+#used to create website for doctype records insode doctype/template/.html
+website_generators = ["Book"]
+
+
+
+
+sqlite_search = ['libros.search.LibrosSearch']
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Apps
 # ------------------
@@ -33,7 +287,7 @@ scheduler_events = {
 # include js, css files in header of desk.html
 # app_include_css = "/assets/libros/css/libros.css"
 # app_include_js = "/assets/libros/js/libros.js"
-app_include_js = "custom_desk.bundle.js"
+# app_include_js = "custom_desk.bundle.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/libros/css/libros.css"
@@ -67,10 +321,7 @@ app_include_js = "custom_desk.bundle.js"
 # home_page = "login"
 
 # Desk user home page (by Role) - redirect to Libros workspace on login
-role_home_page = {
-	"Library Member": "desk/libros",
-	"Library Admin": "desk/libros"
-}
+
 
 # Generators
 # ----------
@@ -224,8 +475,8 @@ role_home_page = {
 
 # Request Events
 # ----------------
-# before_request = ["libros.utils.before_request"]
-# after_request = ["libros.utils.after_request"]
+before_request = ["libros.utils.before_request"]
+after_request = ["libros.utils.after_request"]
 
 # Job Events
 # ----------
@@ -263,15 +514,18 @@ role_home_page = {
 # 	"libros.auth.validate"
 # ]
 
+
 # Automatically update python controller files with type annotations for this app.
 # export_python_type_annotations = True
 
-# default_log_clearing_doctypes = {
-# 	"Logging DocType Name": 30  # days to retain logs
-# }
+default_log_clearing_doctypes = {
+	"Notification Log": 1  # days to retain logs
+}
 
 # Translation
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
+
+
 

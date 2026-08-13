@@ -2,26 +2,41 @@
  "actions": [],
  "allow_bulk_edit": 1,
  "allow_rename": 1,
- "creation": "2026-07-29 14:18:58.290656",
+ "autoname": "field:hero_name",
+ "creation": "2026-08-05 18:43:34.221394",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "description"
+  "amended_from",
+  "hero_name"
  ],
  "fields": [
   {
-   "fieldname": "description",
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Heros Name",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "hero_name",
    "fieldtype": "Data",
-   "label": "Description"
+   "label": "Name",
+   "unique": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
+ "is_submittable": 1,
  "links": [],
- "modified": "2026-07-29 14:19:35.224030",
+ "modified": "2026-08-05 18:45:09.733638",
  "modified_by": "Administrator",
  "module": "Libros",
- "name": "Test Document",
+ "name": "Heros Name",
+ "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [
   {
@@ -34,6 +49,7 @@
    "report": 1,
    "role": "System Manager",
    "share": 1,
+   "submit": 1,
    "write": 1
   }
  ],
@@ -41,5 +57,6 @@
  "rows_threshold_for_grid_search": 20,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "hero_name"
 }

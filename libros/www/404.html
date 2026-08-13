@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>404 - Page Not Found</title>
+
+		<style>
+			* {
+				margin: 0;
+				padding: 0;
+				box-sizing: border-box;
+				font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+			}
+
+			body {
+				height: 100vh;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				overflow: hidden;
+				background: linear-gradient(135deg, #6a11cb, #2575fc, #00c9ff);
+				background-size: 400% 400%;
+				animation: gradient 12s ease infinite;
+			}
+
+			@keyframes gradient {
+				0% {
+					background-position: 0% 50%;
+				}
+				50% {
+					background-position: 100% 50%;
+				}
+				100% {
+					background-position: 0% 50%;
+				}
+			}
+
+			/* Floating circles */
+
+			.circle {
+				position: absolute;
+				border-radius: 50%;
+				backdrop-filter: blur(5px);
+				background: rgba(255, 255, 255, 0.15);
+				animation: float 8s ease-in-out infinite;
+			}
+
+			.circle:nth-child(1) {
+				width: 180px;
+				height: 180px;
+				top: 8%;
+				left: 10%;
+			}
+
+			.circle:nth-child(2) {
+				width: 120px;
+				height: 120px;
+				bottom: 10%;
+				right: 15%;
+				animation-delay: 2s;
+			}
+
+			.circle:nth-child(3) {
+				width: 80px;
+				height: 80px;
+				top: 65%;
+				left: 18%;
+				animation-delay: 4s;
+			}
+
+			@keyframes float {
+				0%,
+				100% {
+					transform: translateY(0px);
+				}
+				50% {
+					transform: translateY(-25px);
+				}
+			}
+
+			/* Glass Card */
+
+			.container {
+				position: relative;
+				width: 420px;
+				max-width: 90%;
+				padding: 45px 35px;
+				text-align: center;
+
+				background: rgba(255, 255, 255, 0.12);
+				border: 1px solid rgba(255, 255, 255, 0.25);
+				backdrop-filter: blur(18px);
+				-webkit-backdrop-filter: blur(18px);
+				border-radius: 25px;
+
+				box-shadow:
+					0 8px 32px rgba(0, 0, 0, 0.25),
+					inset 0 0 1px rgba(255, 255, 255, 0.6);
+
+				color: white;
+				animation: fadeUp 1s ease;
+			}
+
+			@keyframes fadeUp {
+				from {
+					opacity: 0;
+					transform: translateY(40px);
+				}
+				to {
+					opacity: 1;
+					transform: translateY(0);
+				}
+			}
+
+			.error-code {
+				font-size: 120px;
+				font-weight: 900;
+				letter-spacing: 5px;
+				color: #fff;
+				text-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+			}
+
+			h2 {
+				margin-top: -10px;
+				font-size: 30px;
+				margin-bottom: 15px;
+			}
+
+			p {
+				color: rgba(255, 255, 255, 0.9);
+				line-height: 1.7;
+				margin-bottom: 30px;
+			}
+
+			.btn {
+				display: inline-block;
+				text-decoration: none;
+				color: white;
+				padding: 14px 35px;
+				border-radius: 50px;
+				border: 1px solid rgba(255, 255, 255, 0.3);
+				background: rgba(255, 255, 255, 0.15);
+				backdrop-filter: blur(10px);
+				transition: 0.35s;
+				font-weight: 600;
+			}
+
+			.btn:hover {
+				background: white;
+				color: #2575fc;
+				transform: translateY(-4px);
+				box-shadow: 0 10px 25px rgba(255, 255, 255, 0.25);
+			}
+
+			.footer {
+				margin-top: 25px;
+				font-size: 13px;
+				opacity: 0.75;
+			}
+
+			@media (max-width: 500px) {
+				.error-code {
+					font-size: 90px;
+				}
+
+				h2 {
+					font-size: 24px;
+				}
+
+				.container {
+					padding: 35px 25px;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<div class="circle"></div>
+		<div class="circle"></div>
+		<div class="circle"></div>
+
+		<div class="container">
+
+			
+			<svg class="icon" width="50" height="50">
+				<use href="/assets/libros/image/svg-pack.svg#circle-heart"></use>
+			</svg>
+
+			<svg class="icon" width="50" height="50">
+				<use href="/assets/libros/image/svg-pack.svg#cloud-arrow"></use>
+			</svg>
+
+			<svg class="icon" width="50" height="50">
+				<use href="/assets/libros/image/svg-pack.svg#rainbow"></use>
+			</svg>
+				<div class="error-code">404</div>
+
+			<h2>Oops! Page Not Found</h2>
+
+		
+
+			<a href="/" class="btn">🏠 Go Home</a>
+		</div>
+	</body>
+</html>

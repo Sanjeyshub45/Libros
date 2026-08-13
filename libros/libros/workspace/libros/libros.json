@@ -1,7 +1,7 @@
 {
  "app": "libros",
  "charts": [],
- "content": "[{\"id\":\"FSH6oLbLCm\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h1\\\"><b><i>Libros Workspace</i></b></span>\",\"col\":12}},{\"id\":\"mB9E7jvFzy\",\"type\":\"card\",\"data\":{\"card_name\":\"Books\",\"col\":4}},{\"id\":\"IS6lCa6d1-\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Author Shortcut\",\"col\":3}},{\"id\":\"LvTRWMMtiu\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"vuNW5IPtgG\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Book Quick List\",\"col\":4}},{\"id\":\"fHBhWBRauL\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Book Number Card\",\"col\":4}}]",
+ "content": "[{\"id\":\"FSH6oLbLCm\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h1\\\"><b><i>Libros Workspace</i></b></span>\",\"col\":12}},{\"id\":\"LvTRWMMtiu\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"8_mzaNY2cP\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Book\",\"col\":3}}]",
  "creation": "2026-07-16 17:52:09.363193",
  "custom_blocks": [],
  "docstatus": 0,
@@ -14,47 +14,16 @@
  "is_hidden": 0,
  "label": "Libros",
  "link_type": "DocType",
- "links": [
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Books",
-   "link_count": 1,
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Card Break"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Book",
-   "link_count": 0,
-   "link_to": "Book",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  }
- ],
- "modified": "2026-07-23 12:56:38.419772",
+ "links": [],
+ "modified": "2026-08-06 11:02:44.473399",
  "modified_by": "Administrator",
  "module": "Libros",
  "name": "Libros",
- "number_cards": [
-  {
-   "label": "Book Number Card",
-   "number_card_name": "Book Number Card"
-  }
- ],
+ "number_cards": [],
  "owner": "Administrator",
  "parent_page": "",
  "public": 1,
- "quick_lists": [
-  {
-   "document_type": "Book",
-   "label": "Book Quick List",
-   "quick_list_filter": "[]"
-  }
- ],
+ "quick_lists": [],
  "roles": [
   {
    "role": "Library Admin"
@@ -66,11 +35,11 @@
  "sequence_id": 0.0,
  "shortcuts": [
   {
-   "color": "Green",
+   "color": "Grey",
    "doc_view": "List",
-   "label": "Author Shortcut",
-   "link_to": "Author",
-   "stats_filter": "[]",
+   "label": "Book",
+   "link_to": "Book",
+   "stats_filter": "[[\"Book\",\"status\",\"=\",\"Available\"]]",
    "type": "DocType"
   }
  ],
