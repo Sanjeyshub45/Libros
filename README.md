@@ -71,3 +71,11 @@ https://drive.google.com/file/d/1E4Jl6MCXZ4CDNHpng1kJ1UIxLn4iV8Z3/view?usp=drive
 ### Drive Link
 https://drive.google.com/file/d/1oB5YhrH7ro542fCqHB_Oax2iANKrFRsN/view?usp=drivesdk
 
+## Assignment 8:   js-frappe-realtime Assignment
+
+### File
+- `libros/doctype/prefill`
+
+### Drive Link
+https://drive.google.com/file/d/12E3Ha2CN72J62Zs977kqLmV0GmT8VWd8/view?usp=sharing
+
