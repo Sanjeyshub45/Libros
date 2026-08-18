@@ -7,32 +7,32 @@ app_license = "mit"
 
 
 #custom  js,css injection in desk:---place in public/ with format of (<filename>.bundle.js )
-app_include_js =["custom_desk.bundle.js","custom.bundle.js"] 
-app_include_css = "custom.bundle.css"
+# app_include_js =["custom_desk.bundle.js","custom.bundle.js"] 
+# app_include_css = "custom.bundle.css"
 
 
 #custom  js,css injection in web:---place in public/ with format of (<filename>.bundle.js )
-web_include_js = "custom_web.bundle.js"
-web_include_css = "custom_web.bundle.css"
+# web_include_js = "custom_web.bundle.js"
+# web_include_css = "custom_web.bundle.css"
 
 
 #custom  js,css injection in webforms:---place in public/ with format of (<filename>.bundle.js ) also have to create .css file inside webform/ to activate css.
-webform_include_js = {
-    "Book":"public/js/custom_webform.bundle.js"
-}
-webform_include_css = {
-    "Book":"public/css/custom_webform.bundle.css"
-}
+# webform_include_js = {
+#     "Book":"public/js/custom_webform.bundle.js"
+# }
+# webform_include_css = {
+#     "Book":"public/css/custom_webform.bundle.css"
+# }
 
 #cutom js injection in page created in page doctype .no css for this
-page_js = {
-    "demo-page":"public/js/custom_page.bundle.js"
-}
+# page_js = {
+#     "demo-page":"public/js/custom_page.bundle.js"
+# }
 
-#custom sound injection
-sounds = [
-    {"name":"explosion","src":"/assets/libros/sounds/explosion.mp3","volume":"1"}
-]
+# #custom sound injection
+# sounds = [
+#     {"name":"explosion","src":"/assets/libros/sounds/explosion.mp3","volume":"1"}
+# ]
 
 
 #email hook to override deafult enail sender:
@@ -40,7 +40,7 @@ sounds = [
 # get_sender_details = "libros.custom_email.get_sender_details"
 
 #boot info:used to add information in boot while user logged in:
-extend_bootinfo = "libros.boot.boot_session"
+# extend_bootinfo = "libros.boot.boot_session"
 
 #website_context created in webpage doctype -> used to add context information to websites that appears globally.
 website_context = {
@@ -50,13 +50,13 @@ website_context = {
 }
 
 #used to update website context for one particular page
-extend_website_page_controller_context = {
-    "frappe.www.404":"libros.www.404"
-}
+# extend_website_page_controller_context = {
+#     "frappe.www.404":"libros.www.404"
+# }
 
 
 #update website context created inside www/ ->for dynamic global values
-update_website_context = "libros.overrides.overrides.website_context"
+# update_website_context = "libros.overrides.overrides.website_context"
 
 
 
@@ -119,11 +119,11 @@ website_clear_cache = (
 # }
 
 #used to set default mail footer
-default_mail_footer = """
- <div>
- Sent via <a href="https://kopykat.in" target="_blank">Kopykat</a>
-</div>
-"""
+# default_mail_footer = """
+#  <div>
+#  Sent via <a href="https://kopykat.in" target="_blank">Kopykat</a>
+# </div>
+# """
 
 #used to schedule tasks also look at scheduler_tick_interval on common_site_config:
 # scheduler_events = {
@@ -134,12 +134,12 @@ default_mail_footer = """
 
 
 #used to add extra field to timline of form view:
-additional_timeline_content = {
-    "ToDo": ["libros.timeline.todo_timeline"]
-}
+# additional_timeline_content = {
+#     "ToDo": ["libros.timeline.todo_timeline"]
+# }
 
 #ignore the link  on doctype documnent when deleting the linked document
-ignore_links_on_delete =  ["Test"]
+# ignore_links_on_delete =  ["Test"]
 
 #used to override whitlisted method
 # override_whitelisted_methods = {
@@ -161,22 +161,22 @@ doctype_js = {
 
 
 #WORKS ON timeo of login
-on_login = "libros.overrides.overrides.successful_login"
+# on_login = "libros.overrides.overrides.successful_login"
 # works after login
-on_session_creation = "libros.overrides.overrides.allocate_free_credits"
+# on_session_creation = "libros.overrides.overrides.allocate_free_credits"
 # works when
-on_logout = "libros.overrides.overrides.on_logout"
+# on_logout = "libros.overrides.overrides.on_logout"
 
 
 #used to export meta data of doctype is separate folder fixtures/<doctype_name>.json:
-fixtures = [
-    "ToDo"
-]
+# fixtures = [
+#     "ToDo"
+# ]
 
 #used to set doc visibilty permission based on user.
-permission_query_condition = {
-    "ToDo":"libros.permissions.todo_query"
-}
+# permission_query_condition = {
+#     "ToDo":"libros.permissions.todo_query"
+# }
 
 #
 # auto_cancel_exempted_doctypes = ["Hero"]
@@ -205,11 +205,11 @@ permission_query_condition = {
 
 
 #used to create frappe's signup form 
-signup_form_template = "libros/templates/signup-form.html"
+# signup_form_template = "libros/templates/signup-form.html"
 
 
 #used to mainpulate list view(for specific doctype) :
-doctype_list_js = {"List View":"public/js/doctype_list.bundle.js"}
+# doctype_list_js = {"List View":"public/js/doctype_list.bundle.js"}
 
 
 # used to customize tree doctype view:
@@ -223,12 +223,9 @@ doctype_list_js = {"List View":"public/js/doctype_list.bundle.js"}
 # app_include_icons = "libros/public/image/svg-pack.svg"
 
 #used to create website for doctype records insode doctype/template/.html
-website_generators = ["Book"]
+# website_generators = ["Book"]
 
-
-
-
-sqlite_search = ['libros.search.LibrosSearch']
+# sqlite_search = ['libros.search.LibrosSearch']
 
 
 

@@ -145,4 +145,107 @@ frappe.ui.form.on("JS API", {
 	// 		console.log(frm.get_selected());
 	// 	});
 	// },
+	// refresh(frm) {
+	// 	let d = new frappe.ui.Dialog({
+	// 		title: "Form Dialog",
+	// 		fields: [
+	// 			{
+	// 				label: "USER NAME",
+	// 				fieldtype: "HTML",
+	// 				fieldname: "username",
+	// 			},
+	// 		],
+	// 	});
+
+	// 	d.show();
+	// 	let wrapper = $(d.fields_dict.username.wrapper);
+	// 	wrapper.html(`<div class="my-control"></div>`);
+
+	// 	let due_date = frappe.ui.form.make_control({
+	// 		parent: wrapper.find(".my-control"),
+	// 		df: {
+	// 			label: "Due Date",
+	// 			fieldname: "due_date",
+	// 			fieldtype: "Date",
+	// 			reqd: 1,
+	// 		},
+	// 		render_input: true,
+	// 	});
+	// },
+
+	// refresh(frm) {
+	// 	frappe.msgprint(JSON.stringify(frappe.get_route()));
+	// 	console.log(frappe.get_route());
+	// },
+	// username(frm) {
+	// 	frappe.set_route("List", "JS API", "List", { gender: "Female" });
+	// },
+	// refresh(frm){
+	// 	var result = frappe.format("5500", { fieldtype: "Currency" });
+	// 	frappe.msgprint(result);
+	// }
+	// refresh(frm) {
+	// 	let d = new frappe.ui.Dialog({
+	// 		fields: [
+	// 			{
+	// 				fieldname: "username",
+	// 				fieldtype: "Data",
+	// 				label: "Name",
+	// 			},
+	// 		],
+	// 		title: "Test Dialog",
+	// 		primary_action_label: "Test",
+	// 		primary_action(values) {
+				
+	// 			frappe.msgprint({
+	// 				title: "Test Message",
+	// 				message: values.username,
+	// 				indicator: "red",
+	// 				primary_action: {
+	// 					label: "Dialog",
+	// 					server_action: "libros.libros.api.greet",
+	// 					args:{d:"world"}
+	// 				},
+	// 			});
+	// 			d.hide();
+	// 		},
+	// 	});
+	// 	d.show();
+	// },
+
+	// refresh(frm){
+	// 	frappe.throw({
+	// 				title: "Test Message",
+	// 				message: "Error",
+	// 				indicator: "orange",
+	// 			});
+	// }
+	// refresh(frm){
+	// 	frappe.confirm("Yes/No",
+	// 		()=>{
+	// 		frappe.msgprint("Selected yES")
+	// 	},
+	// 	()=>{
+	// 		frappe.msgprint("Selected nO");
+	// 	})
+	// }
+	// refresh(frm){
+	// 	frappe.warn(
+	// 		"Are you sure you want to proceed?",
+	// 		"<h1>There are unsaved changes on this page</h1>",
+	// 		()=>{
+	// 			frappe.msgprint("Continue Selected")
+	// 		},
+	// 		'Continue',
+	// 		true
+	// 	);
+	// }
+	// refresh(frm){
+	// 	frappe.show_alert("Hello",10);
+	// 	frappe.show_progress("Boosting",9,10,"Keep Tight")
+	// }
+	// onload_post_render(frm){
+	// 	frappe.new_doc("JS API",{"username":"Sanjey S","accepted":"No"})
+	// }
+
 });

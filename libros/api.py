@@ -20,31 +20,32 @@ from libros.search import LibrosSearch
 #     return {
 #         "message": "Signup Successful"
 #     }
-@frappe.whitelist()
-def sumOf(a, b):
-    return int(a)+int(b)
+# @frappe.whitelist()
+# def sumOf(a, b):
+#     return int(a)+int(b)
 
-@frappe.whitelist(allow_guest=True)
-def login(usr,password):
-    if usr == "Administrator" and password == "rh45":
-        return "Login Success"
-
-
-@frappe.whitelist()
-def search(query, filters=None):
-    search = LibrosSearch()
-
-    result = search.search(query, filters=filters)
-
-    return result
-
-import frappe
+# @frappe.whitelist(allow_guest=True)
+# def login(usr,password):
+#     if usr == "Administrator" and password == "rh45":
+#         return "Login Success"
 
 
-@frappe.whitelist()
-def create_todo(todo_description):
-    todo = frappe.new_doc("ToDo")
-    todo.description = todo_description
-    todo.save()
+# @frappe.whitelist()
+# def search(query, filters=None):
+#     search = LibrosSearch()
 
-    return todo.name
+#     result = search.search(query, filters=filters)
+
+#     return result
+
+# import frappe
+
+
+# @frappe.whitelist()
+# def create_todo(todo_description):
+#     todo = frappe.new_doc("ToDo")
+#     todo.description = todo_description
+#     todo.save()
+
+#     return todo.name
+
